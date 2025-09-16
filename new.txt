@@ -1,0 +1,3 @@
+This is a sample text file for testing LangChain document loaders.
+LangChain is a powerful framework for building applications with large language models.
+It provides various tools and utilities for working with documents, prompts, and chains.
